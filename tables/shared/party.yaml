@@ -19,7 +19,7 @@ attributes:
   country_code:
     type: text(2)
     description: The country the party is established in, as ISO 3166-1 alpha-2.
-    means: {wanted: The country a party is established in}
+    means: {nothing: external}
     required: true
 examples:
   - {party_code: P-1042, party_name: Van Dijk Flowers, country_code: NL}
