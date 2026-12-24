@@ -1,6 +1,6 @@
 name: Publish website
 
-# Checks the model, and publishes its website and bindings.json with GitHub Pages.
+# Checks the model, and publishes its website, bindings.json and the RDF mapping with GitHub Pages.
 # A pull request only checks and builds.
 
 on:
@@ -31,7 +31,7 @@ jobs:
       - run: python -m pip install "$VARDA"
       - run: varda check . --strict
       - run: varda site . --out public
-      - run: varda generate . --out public --only bindings --strict
+      - run: varda generate . --out public --only bindings --only r2rml --strict
       - uses: actions/upload-pages-artifact@v5
         with:
           path: public/
