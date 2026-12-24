@@ -27,10 +27,10 @@ requirements:
     source: {system: required}
   measures: {unit: required, description: recommended}
 
-# The vocabulary that `means:` picks its terms from. `varda bind pull acme 1.0.0`
+# The vocabulary that `means:` picks its terms from. `varda bind pull acme 1.0.1`
 # pins that release of it.
 vocabulary:
-  pinned: {acme: meaning/acme-1.0.0.digest.json}
+  pinned: {acme: meaning/acme-1.0.1.digest.json}
   standard: [rdfs, dcterms]
   releases: {acme: "github:mluttikh/acme-logistics-demo"}
 
