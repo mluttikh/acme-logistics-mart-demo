@@ -23,6 +23,7 @@ Each side publishes one file, and the other keeps a copy of it.
 |---|---|---|
 | [`meaning/acme-1.1.1.digest.json`](meaning/acme-1.1.1.digest.json) | the vocabulary | Every term, with its definition and status |
 | [`bindings.json`](https://mluttikh.github.io/acme-logistics-mart-demo/bindings.json) | this data mart | Every table and column, with the term it means and the address of its page |
+| [`rdf/mart.r2rml.ttl`](https://mluttikh.github.io/acme-logistics-mart-demo/rdf/mart.r2rml.ttl) | this data mart | How an RDF tool reads each row as a thing of the vocabulary, in R2RML |
 
 ## What is in the repository
 

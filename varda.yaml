@@ -41,5 +41,8 @@ options:
   dialect: duckdb
   schema: mart
 generators:
+  # Where each row has its address, so there is also a file that says how to
+  # read the mart as RDF. A carrier is at https://example.org/acme/id/carrier/ACMR.
+  r2rml: {rows: https://example.org/acme/id/}
   bindings:
     repository: https://github.com/mluttikh/acme-logistics-mart-demo
