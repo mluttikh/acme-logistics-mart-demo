@@ -5,6 +5,8 @@ version: 1.0.0
 iri: https://example.org/acme/data/logistics
 # Where `varda site` is published: each term of the vocabulary links to the tables there.
 site: https://mluttikh.github.io/acme-logistics-mart-demo/
+# The website has the editor too, so that anybody can propose a change from the browser.
+web_editor: true
 
 # Types you can use in any table, so a weight is a weight everywhere.
 types:
