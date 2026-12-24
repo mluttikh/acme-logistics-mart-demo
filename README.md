@@ -33,6 +33,13 @@ Each side publishes one file, and the other keeps a copy of it.
 - `meaning/`: the pinned release of the vocabulary.
 - `.github/workflows/publish.yml`: checks every change, and publishes the website.
 
+## Propose a change from the browser
+
+Every table on the website has *Propose a change*. It opens varda's editor right there, with nothing
+to install: try [Carrier](https://mluttikh.github.io/acme-logistics-mart-demo/edit/index.html#/tables/transport/carrier.yaml).
+What you change stays in your own browser, until you choose *Changes* and *Ask for these changes*. That
+opens an issue here on GitHub, for you to send.
+
 ## Try it yourself
 
 ```bash
