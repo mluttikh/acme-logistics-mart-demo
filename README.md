@@ -21,7 +21,7 @@ Each side publishes one file, and the other keeps a copy of it.
 
 | File | From | What it says |
 |---|---|---|
-| [`meaning/acme-1.0.0.digest.json`](meaning/acme-1.0.0.digest.json) | the vocabulary | Every term, with its definition and status |
+| [`meaning/acme-1.0.1.digest.json`](meaning/acme-1.0.1.digest.json) | the vocabulary | Every term, with its definition and status |
 | [`bindings.json`](https://mluttikh.github.io/acme-logistics-mart-demo/bindings.json) | this data mart | Every table and column, with the term it means and the address of its page |
 
 ## What is in the repository
