@@ -20,7 +20,7 @@ measures:
     not_additive_over: snapshot_date
     aggregate: last
     description: Units in stock at close of business.
-    means: {wanted: The number of units of a SKU in stock at one moment}
+    means: acme:quantity-on-hand
     minimum: 0
 examples:
   - snapshot_date: 2026-03-30
